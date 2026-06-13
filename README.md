@@ -34,8 +34,8 @@ The three projects span three markets (US · KR · SG) and three strategy dimens
 - **Sungkyunkwan University (SKKU)** — B.B.A. Global Business (expected 2027)
 - **Indiana University Kelley School of Business** — Exchange student · I-Core programme
 - **BDA (Big Data Analytics Society)** — Python & data analysis
-- **CFA Level I** — Candidate (Nov 2026)
-- **Certifications in progress:** ADsP · SQLD · 투운사
+- **Certifications:** ADsP
+- **Certifications in progress:** SQLD · 투운사
 
 ---
 
